@@ -1,4 +1,6 @@
-github开源地址https://github.com/xihuan22d/BeyondPhysics(你的收藏是作者前进的动力哦,欢迎在github留星哦)
+github开源地址https://github.com/xihuan22d/BeyondPhysics
+
+(你的收藏是作者前进的动力,欢迎在github留星哦)
 
 框架demo下载地址: http://47.97.113.47:4126/apks/beyondPhysics.apk
 
